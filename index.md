@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I intend to major in mechanical engineering and minor in aerospace engineering, with a particular interest in spacecraft design. I am primarily looking for a research group and an internship, but I am also very open to team projects as well. 

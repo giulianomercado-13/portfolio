@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Analysis of Functions
-description: Class project with Graphs
+title: ENGRD 2020 Portfolio Project
+description: Class portfolio problem about trusses 
 technologies:
   - MATLAB
   - Python
