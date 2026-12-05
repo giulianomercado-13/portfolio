@@ -4,6 +4,8 @@ title: ENGRD 2020 Portfolio Project
 description: Design and analysis of truss pedestrian bridge 
 technologies:
 featured: true   # change to true to always show this project on your home page
+image: /assets/images/truss-design-final.jpg
+image alt: Truss design final
 ---
 
 **Executive Summary:**
