@@ -9,7 +9,7 @@ image alt: Truss design cover
 ---
 
 ## Executive Summary:
-I designed a suitable truss design for a bridge that can support pedestrians safely while using minimum material.
+I designed a truss design for a bridge that can support pedestrians safely while using minimum material. The design satisfies all requirements, with a factor of safety of 2.61, maximum vertical deflection of 23.87 mm, and total structural mass of 23.179 kg.
 
 ## Design Objectives:
 - Create suitable truss configuration.
